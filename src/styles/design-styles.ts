@@ -1668,42 +1668,42 @@ const cassetteFuturismStyle: DesignStyle = {
       id: 'terminal',
       name: 'Terminal',
       colors: {
-        primary: '#e6d5b8',        // Beige/cream
-        secondary: '#4a5568',      // Slate gray
-        accent: '#ff6b35',         // Retro orange
-        background: '#2d3748',     // Dark gray
-        surface: '#1a202c',        // Darker gray
-        text: '#00ff00',           // Terminal green
-        textSecondary: '#e6d5b8',  // Beige text
-        border: '#718096'          // Medium gray
+        primary: '#d4a574',        // Warm beige
+        secondary: '#5a6c7d',      // Slate blue-gray
+        accent: '#00ff41',         // Terminal green (for accents only)
+        background: '#1a1f2e',     // Deep blue-black
+        surface: '#252d3d',        // Lighter blue-gray
+        text: '#e8dcc8',           // Light beige (readable body text)
+        textSecondary: '#a8a39d',  // Muted beige-gray
+        border: '#4a5568'          // Medium gray
       }
     },
     {
       id: 'spaceship',
       name: 'Spaceship',
       colors: {
-        primary: '#cbd5e0',        // Light gray
-        secondary: '#2d3748',      // Dark gray
-        accent: '#ed8936',         // Warm orange
-        background: '#1a1a1a',     // Almost black
-        surface: '#2d2d2d',        // Charcoal
-        text: '#ff9500',           // Amber/orange display
-        textSecondary: '#cbd5e0',  // Light gray text
-        border: '#4a5568'          // Slate border
+        primary: '#c9b8a0',        // Sand/tan
+        secondary: '#3d4451',      // Charcoal blue
+        accent: '#ff8c00',         // Bright amber (for accents only)
+        background: '#0d0d0d',     // Almost black
+        surface: '#1a1a1a',        // Dark charcoal
+        text: '#e8e6e3',           // Off-white (readable body text)
+        textSecondary: '#b0a89f',  // Warm gray
+        border: '#3a3a3a'          // Dark gray border
       }
     },
     {
       id: 'station',
       name: 'Station',
       colors: {
-        primary: '#f7fafc',        // Off-white
-        secondary: '#718096',      // Medium gray
-        accent: '#48bb78',         // Retro green
-        background: '#0f1419',     // Deep black
-        surface: '#1c2128',        // Dark surface
-        text: '#00d9ff',           // Cyan display
-        textSecondary: '#f7fafc',  // Off-white text
-        border: '#2d3748'          // Dark gray border
+        primary: '#b8c5d0',        // Cool light gray
+        secondary: '#455a64',      // Blue-gray
+        accent: '#00e5ff',         // Bright cyan (for accents only)
+        background: '#0a0e14',     // Deep black-blue
+        surface: '#151b24',        // Dark blue-gray
+        text: '#d9e1e8',           // Light blue-gray (readable body text)
+        textSecondary: '#8a99a8',  // Muted blue-gray
+        border: '#2d3748'          // Medium blue-gray
       }
     }
   ],

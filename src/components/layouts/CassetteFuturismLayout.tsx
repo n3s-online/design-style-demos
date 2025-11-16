@@ -37,9 +37,9 @@ export function CassetteFuturismLayout() {
         <div className={cn(currentStyle.card.container, "p-6 sm:p-8 md:p-10")}>
           <div className="space-y-4">
             <div className="flex items-center gap-3 mb-4">
-              <div className="w-3 h-3 rounded-full bg-palette-accent shadow-[0_0_8px_rgba(255,107,53,0.8)]"></div>
+              <div className="w-3 h-3 rounded-full bg-palette-accent shadow-[0_0_10px_currentColor] animate-pulse" style={{color: 'var(--palette-accent)'}}></div>
               <div className="w-3 h-3 rounded-full bg-green-500 shadow-[0_0_8px_rgba(34,197,94,0.8)]"></div>
-              <div className="w-3 h-3 rounded-full bg-blue-500 shadow-[0_0_8px_rgba(59,130,246,0.8)]"></div>
+              <div className="w-3 h-3 rounded-full bg-yellow-500 shadow-[0_0_8px_rgba(234,179,8,0.8)]"></div>
             </div>
             <h1 className={cn(currentStyle.card.title, "text-2xl sm:text-3xl md:text-4xl")}>
               [SYSTEM] ACME CORP TERMINAL
