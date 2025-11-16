@@ -1673,8 +1673,8 @@ const cassetteFuturismStyle: DesignStyle = {
         accent: '#00ff41',         // Terminal green (for accents only)
         background: '#1a1f2e',     // Deep blue-black
         surface: '#252d3d',        // Lighter blue-gray
-        text: '#e8dcc8',           // Light beige (readable body text)
-        textSecondary: '#a8a39d',  // Muted beige-gray
+        text: '#e8dcc8',           // Light beige (main headings)
+        textSecondary: '#d4c8b4',  // Lighter beige (body text - readable)
         border: '#4a5568'          // Medium gray
       }
     },
@@ -1687,8 +1687,8 @@ const cassetteFuturismStyle: DesignStyle = {
         accent: '#ff8c00',         // Bright amber (for accents only)
         background: '#0d0d0d',     // Almost black
         surface: '#1a1a1a',        // Dark charcoal
-        text: '#e8e6e3',           // Off-white (readable body text)
-        textSecondary: '#b0a89f',  // Warm gray
+        text: '#e8e6e3',           // Off-white (main headings)
+        textSecondary: '#d1cdc8',  // Light warm gray (body text - readable)
         border: '#3a3a3a'          // Dark gray border
       }
     },
@@ -1701,8 +1701,8 @@ const cassetteFuturismStyle: DesignStyle = {
         accent: '#00e5ff',         // Bright cyan (for accents only)
         background: '#0a0e14',     // Deep black-blue
         surface: '#151b24',        // Dark blue-gray
-        text: '#d9e1e8',           // Light blue-gray (readable body text)
-        textSecondary: '#8a99a8',  // Muted blue-gray
+        text: '#d9e1e8',           // Light blue-gray (main headings)
+        textSecondary: '#b8c5d0',  // Light cool gray (body text - readable)
         border: '#2d3748'          // Medium blue-gray
       }
     }
