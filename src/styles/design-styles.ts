@@ -1657,6 +1657,160 @@ const bentoGridStyle: DesignStyle = {
 }
 
 /**
+ * 90s Website Design Style
+ * Characterized by bright colors, beveled buttons, tiled backgrounds, and nostalgic Web 1.0 aesthetics
+ */
+const ninetiesWebsiteStyle: DesignStyle = {
+  name: '90s-website',
+  displayName: '90s Website',
+  colorPalettes: [
+    {
+      id: 'classic-web',
+      name: 'Classic Web',
+      colors: {
+        primary: '#00ff00',      // Lime green
+        secondary: '#ff1493',    // Hot pink
+        accent: '#00ffff',       // Cyan
+        background: '#ffffff',   // White
+        surface: '#c0c0c0',      // Silver/gray
+        text: '#000000',         // Black
+        textSecondary: '#0000ff', // Blue links
+        border: '#808080'        // Gray border
+      }
+    },
+    {
+      id: 'neon-night',
+      name: 'Neon Night',
+      colors: {
+        primary: '#ffff00',      // Bright yellow
+        secondary: '#ff00ff',    // Magenta
+        accent: '#00bfff',       // Deep sky blue
+        background: '#000080',   // Navy blue
+        surface: '#800080',      // Purple
+        text: '#ffffff',         // White text
+        textSecondary: '#ffff00', // Yellow links
+        border: '#00ffff'        // Cyan border
+      }
+    },
+    {
+      id: 'geocities',
+      name: 'Geocities',
+      colors: {
+        primary: '#ff6600',      // Orange
+        secondary: '#9933ff',    // Purple
+        accent: '#00cc99',       // Teal
+        background: '#ffffcc',   // Light yellow
+        surface: '#ffccff',      // Light pink
+        text: '#000080',         // Navy text
+        textSecondary: '#cc0000', // Red links
+        border: '#000000'        // Black border
+      }
+    }
+  ],
+  metadata: {
+    description: 'A nostalgic throwback to the early web era featuring beveled buttons, tiled backgrounds, bright colors, and classic Web 1.0 aesthetics',
+    characteristics: [
+      'Beveled and embossed 3D effects',
+      'Tiled repeating backgrounds',
+      'Comic Sans and decorative fonts',
+      'Thick visible borders and frames',
+      'Multiple drop shadows',
+      'Bright, high-contrast color schemes',
+      'Under construction aesthetic',
+      'Visitor counter vibes'
+    ],
+    colorPalette: [
+      'Lime green, hot pink, and cyan (Classic Web)',
+      'Bright yellow, magenta, and electric blue (Neon Night)',
+      'Orange, purple, and teal on pastels (Geocities)',
+      'High saturation, maximum vibrancy'
+    ],
+    typography: [
+      'Comic Sans MS and fun display fonts',
+      'Multiple text effects (shadows, outlines)',
+      'Centered text alignment',
+      'Mixed font sizes for emphasis',
+      'Underlined hyperlinks'
+    ]
+  },
+  background: {
+    body: 'bg-gradient-to-br from-purple-300 via-pink-300 to-blue-300',
+    container: 'bg-palette-background border-4 border-palette-border shadow-[inset_-2px_-2px_0px_rgba(0,0,0,0.3),inset_2px_2px_0px_rgba(255,255,255,0.7)] rounded-none',
+  },
+  card: {
+    container: 'border-4 border-palette-border shadow-[inset_-2px_-2px_4px_rgba(0,0,0,0.4),inset_2px_2px_4px_rgba(255,255,255,0.8),4px_4px_0px_rgba(0,0,0,0.3)] bg-palette-surface rounded-none',
+    title: 'font-bold text-3xl text-center text-palette-text drop-shadow-[2px_2px_0px_rgba(255,255,255,0.5)]',
+    content: 'font-normal text-base text-palette-text',
+  },
+  navbar: {
+    container: 'border-b-4 border-palette-border bg-palette-primary shadow-[0_4px_0px_rgba(0,0,0,0.3)]',
+    select: 'border-2 border-palette-border bg-palette-background font-bold text-palette-text shadow-[inset_-1px_-1px_2px_rgba(0,0,0,0.3),inset_1px_1px_2px_rgba(255,255,255,0.7)] focus:ring-2 focus:ring-palette-accent',
+    text: 'text-palette-text font-bold drop-shadow-[1px_1px_0px_rgba(0,0,0,0.5)]',
+    label: 'text-palette-text font-bold',
+  },
+  button: {
+    base: 'border-2 border-palette-border rounded-sm font-bold text-center transition-all active:shadow-[inset_1px_1px_4px_rgba(0,0,0,0.5)] active:translate-y-[1px]',
+    // For style selector dialog
+    selected: 'bg-palette-surface text-palette-text shadow-[inset_-1px_-1px_3px_rgba(0,0,0,0.4),inset_1px_1px_3px_rgba(255,255,255,0.8)]',
+    unselected: 'bg-palette-background text-palette-text shadow-[inset_-2px_-2px_3px_rgba(0,0,0,0.3),inset_2px_2px_3px_rgba(255,255,255,0.7)] hover:bg-gray-200',
+    // For general button usage
+    primary: 'bg-palette-primary text-palette-text shadow-[inset_-2px_-2px_4px_rgba(0,0,0,0.3),inset_2px_2px_4px_rgba(255,255,255,0.7),2px_2px_0px_rgba(0,0,0,0.3)]',
+    secondary: 'bg-palette-secondary text-palette-text shadow-[inset_-2px_-2px_4px_rgba(0,0,0,0.3),inset_2px_2px_4px_rgba(255,255,255,0.7),2px_2px_0px_rgba(0,0,0,0.3)]',
+    outline: 'bg-palette-background text-palette-text shadow-[inset_-2px_-2px_4px_rgba(0,0,0,0.3),inset_2px_2px_4px_rgba(255,255,255,0.7),2px_2px_0px_rgba(0,0,0,0.3)]',
+  },
+  input: {
+    base: 'border-2 border-palette-border rounded-sm bg-palette-background font-normal text-palette-text placeholder:text-gray-500 shadow-[inset_1px_1px_3px_rgba(0,0,0,0.4)] focus:ring-2 focus:ring-palette-accent',
+    label: 'font-bold text-palette-text',
+  },
+  textarea: {
+    base: 'border-2 border-palette-border rounded-sm bg-palette-background font-normal text-palette-text placeholder:text-gray-500 shadow-[inset_1px_1px_3px_rgba(0,0,0,0.4)] focus:ring-2 focus:ring-palette-accent',
+  },
+  checkbox: {
+    base: 'border-2 border-palette-border rounded-sm w-5 h-5 accent-palette-primary focus:ring-2 focus:ring-palette-accent',
+    label: 'font-normal text-palette-text',
+  },
+  switch: {
+    base: 'border-2 border-palette-border rounded-full shadow-[inset_1px_1px_2px_rgba(0,0,0,0.3)]',
+  },
+  tabs: {
+    list: 'border-2 border-palette-border bg-palette-surface rounded-none p-1 gap-1 shadow-[inset_1px_1px_2px_rgba(0,0,0,0.3)]',
+    trigger: 'font-bold text-palette-text border-2 border-palette-border transition-all px-4 py-2 rounded-sm',
+    triggerActive: 'bg-palette-background shadow-[inset_1px_1px_3px_rgba(0,0,0,0.4)]',
+    triggerInactive: 'bg-palette-primary shadow-[inset_-2px_-2px_3px_rgba(0,0,0,0.3),inset_2px_2px_3px_rgba(255,255,255,0.7)] hover:brightness-110',
+    content: 'border-2 border-palette-border bg-palette-background p-4 mt-2 shadow-[inset_1px_1px_2px_rgba(0,0,0,0.2)]',
+  },
+  accordion: {
+    item: 'border-2 border-palette-border bg-palette-surface mb-2 shadow-[2px_2px_0px_rgba(0,0,0,0.3)]',
+    trigger: 'font-bold text-palette-text hover:bg-palette-accent p-4 transition-colors',
+    content: 'font-normal text-palette-text p-4 bg-palette-background border-t-2 border-palette-border',
+  },
+  alert: {
+    base: 'border-2 border-palette-border rounded-sm shadow-[inset_-1px_-1px_2px_rgba(0,0,0,0.2),inset_1px_1px_2px_rgba(255,255,255,0.6),2px_2px_0px_rgba(0,0,0,0.3)] p-4',
+    title: 'font-bold text-palette-text',
+    description: 'font-normal text-palette-text',
+  },
+  badge: {
+    base: 'border-2 border-palette-border rounded-sm font-bold text-xs px-2 py-1 shadow-[inset_-1px_-1px_1px_rgba(0,0,0,0.2),inset_1px_1px_1px_rgba(255,255,255,0.6)]',
+    success: 'bg-green-400 text-black border-green-600',
+    warning: 'bg-yellow-400 text-black border-yellow-600',
+    error: 'bg-red-400 text-black border-red-600',
+  },
+  progress: {
+    container: 'border-2 border-palette-border rounded-sm bg-palette-background h-6 shadow-[inset_1px_1px_3px_rgba(0,0,0,0.4)]',
+    bar: 'bg-palette-primary h-full shadow-[inset_-1px_-1px_2px_rgba(0,0,0,0.3),inset_1px_1px_2px_rgba(255,255,255,0.7)]',
+  },
+  slider: {
+    base: 'accent-palette-primary h-3 border border-palette-border',
+  },
+  dialog: {
+    overlay: 'bg-black/60',
+    content: 'border-4 border-palette-border bg-palette-surface shadow-[inset_-2px_-2px_4px_rgba(0,0,0,0.4),inset_2px_2px_4px_rgba(255,255,255,0.8),8px_8px_0px_rgba(0,0,0,0.4)] rounded-none',
+    title: 'font-bold text-2xl text-center text-palette-text drop-shadow-[2px_2px_0px_rgba(255,255,255,0.5)]',
+    description: 'font-normal text-palette-text text-center',
+  },
+}
+
+/**
  * Design Style Registry
  * To add a new style: simply add it to this object
  * This follows the Open-Closed Principle
@@ -1673,6 +1827,7 @@ export const designStyleRegistry: Record<DesignStyleName, DesignStyle> = {
   'pop-art': popArtStyle,
   y2k: y2kStyle,
   vaporwave: vaporwaveStyle,
+  '90s-website': ninetiesWebsiteStyle,
 }
 
 /**
