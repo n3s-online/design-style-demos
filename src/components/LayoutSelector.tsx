@@ -11,6 +11,7 @@ import { VaporwaveLayout } from './layouts/VaporwaveLayout'
 import { BoldMinimalismLayout } from './layouts/BoldMinimalismLayout'
 import { ModernFlatLayout } from './layouts/ModernFlatLayout'
 import { BentoGridLayout } from './layouts/BentoGridLayout'
+import { NinetiesWebsiteLayout } from './layouts/NinetiesWebsiteLayout'
 
 /**
  * LayoutSelector Component
@@ -49,6 +50,8 @@ export function LayoutSelector() {
       return <ModernFlatLayout />
     case 'bento-grid':
       return <BentoGridLayout />
+    case '90s-website':
+      return <NinetiesWebsiteLayout />
 
     // Default fallback layout
     default:
